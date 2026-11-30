@@ -1,17 +1,9 @@
 #!/usr/bin/env python
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2024-2025 Johns Hopkins University
 
 # Author: Junxiang Wang
 # Date: 2024-04-12
-
-# (C) Copyright 2024-2025 Johns Hopkins University (JHU), All Rights Reserved.
-
-# --- begin cisst license - do not edit ---
-
-# This software is provided "as is" under an open source license, with
-# no warranty.  The complete license can be found in license.txt and
-# http://www.cisst.org/cisst/license.txt.
-
-# --- end cisst license ---
 
 """For instructions, see https://dvrk.readthedocs.io, and search for \"dvrk_teleoperation\""""
 

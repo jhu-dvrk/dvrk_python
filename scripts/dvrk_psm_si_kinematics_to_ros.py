@@ -1,17 +1,9 @@
 #!/usr/bin/env python
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2024 Johns Hopkins University
 
 # Author: Anton Deguet
 # Date: 2024-11-06
-
-# (C) Copyright 2024 Johns Hopkins University (JHU), All Rights Reserved.
-
-# --- begin cisst license - do not edit ---
-
-# This software is provided "as is" under an open source license, with
-# no warranty.  The complete license can be found in license.txt and
-# http://www.cisst.org/cisst/license.txt.
-
-# --- end cisst license ---
 
 # To document: script to compute FK using PSM Si forward kinematics
 # using physical DH, also computes GC compensation
