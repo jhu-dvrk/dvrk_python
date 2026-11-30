@@ -1,17 +1,9 @@
 #!/usr/bin/env python
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2025 Johns Hopkins University
 
 # Author: Anton Deguet
 # Date: 2023-09-12
-
-# (C) Copyright 2023-2025 Johns Hopkins University (JHU), All Rights Reserved.
-
-# --- begin cisst license - do not edit ---
-
-# This software is provided "as is" under an open source license, with
-# no warranty.  The complete license can be found in license.txt and
-# http://www.cisst.org/cisst/license.txt.
-
-# --- end cisst license ---
 
 # Start a dVRK system with at least one PSM teleoperation component
 # > rosrun dvrk_robot dvrk_system -j <system-file>

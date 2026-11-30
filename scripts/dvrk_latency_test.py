@@ -1,4 +1,6 @@
 #!/usr/bin/env python
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2024 Johns Hopkins University
 
 # Author: Adnan Munawar
 # Testing Robot IO Loading with varying ROS Communication Load

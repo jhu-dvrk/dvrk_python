@@ -1,8 +1,9 @@
 #!/usr/bin/env python
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2018-2025 Johns Hopkins University
 
 # Authors: Anton Deguet
 # Date: 2018-09-10
-# Copyright JHU 2018-2025
 
 # Simple script to collect data on ECM Classic for gravity
 # compensation identification.

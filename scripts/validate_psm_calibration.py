@@ -1,4 +1,6 @@
 #!/usr/bin/env python
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2024 Johns Hopkins University
 
 import rospy
 import argparse
